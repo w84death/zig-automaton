@@ -1,0 +1,2 @@
+# zig-automaton
+cellular automaton
