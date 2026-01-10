@@ -1,6 +1,6 @@
 const std = @import("std");
-const filename = "automata";
-const filename_win = "automata.exe";
+const filename = "automaton";
+const filename_win = "automaton.exe";
 
 pub fn build(b: *std.Build) void {
     const target = b.standardTargetOptions(.{});
