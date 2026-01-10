@@ -15,6 +15,7 @@ pub fn build(b: *std.Build) void {
         }),
     });
     exe.addIncludePath(b.path("src"));
+    b.installArtifact(exe);
 
     const run_step = b.step("run", "Run the app");
     const run_cmd = b.addRunArtifact(exe);
